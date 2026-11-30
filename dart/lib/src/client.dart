@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/savingsbonds?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [period] - Specific issue period to lookup (YYYY-MM format, e.g., 2024-11). Omit for current rates.
+/// * [period] - Specific issue period to lookup (YYYY-MM format, e.g., 2022-05). Returns that period's issue rates plus what a bond issued then earns today. Omit for current rates.
 class SavingsbondsClient {
   final String apiKey;
   final String baseUrl;

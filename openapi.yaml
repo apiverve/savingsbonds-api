@@ -5,7 +5,9 @@ info:
     I-Bond Rates provides current and historical interest rates for US Series I
     Savings Bonds. I-Bonds are inflation-protected savings bonds with a
     composite rate made up of a fixed rate plus an inflation rate that adjusts
-    every 6 months.
+    every 6 months. Looking up an issue period also returns what a bond bought
+    then earns today, from its fixed rate and the inflation rate at its latest
+    six-month reset.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -30,8 +32,9 @@ paths:
             type: string
           required: false
           description: >-
-            Specific issue period to lookup (YYYY-MM format, e.g., 2024-11).
-            Omit for current rates.
+            Specific issue period to lookup (YYYY-MM format, e.g., 2022-05).
+            Returns that period's issue rates plus what a bond issued then earns
+            today. Omit for current rates.
           example: 2024-11
       responses:
         '200':

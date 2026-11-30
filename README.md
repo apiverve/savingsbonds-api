@@ -1,6 +1,6 @@
 # [I-Bond Rates API](https://apiverve.com/marketplace/savingsbonds?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-I-Bond Rates provides current and historical interest rates for US Series I Savings Bonds. I-Bonds are inflation-protected savings bonds with a composite rate made up of a fixed rate plus an inflation rate that adjusts every 6 months.
+I-Bond Rates provides current and historical interest rates for US Series I Savings Bonds. I-Bonds are inflation-protected savings bonds with a composite rate made up of a fixed rate plus an inflation rate that adjusts every 6 months. Looking up an issue period also returns what a bond bought then earns today, from its fixed rate and the inflation rate at its latest six-month reset.
 
 The I-Bond Rates API provides a simple, reliable way to integrate i-bond rates functionality into your applications. Built for developers who need production-ready i-bond rates capabilities without the complexity of building from scratch.
 

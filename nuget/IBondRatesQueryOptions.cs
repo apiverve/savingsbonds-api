@@ -11,7 +11,7 @@ namespace APIVerve.API.IBondRates
     public class IBondRatesQueryOptions
     {
         /// <summary>
-        /// Specific issue period to lookup (YYYY-MM format, e.g., 2024-11). Omit for current rates.
+        /// Specific issue period to lookup (YYYY-MM format, e.g., 2022-05). Returns that period's issue rates plus what a bond issued then earns today. Omit for current rates.
         /// </summary>
         [JsonProperty("period")]
         public string Period { get; set; }

@@ -1,6 +1,6 @@
 # I-Bond Rates API - PHP Package
 
-I-Bond Rates provides current and historical interest rates for US Series I Savings Bonds. I-Bonds are inflation-protected savings bonds with a composite rate made up of a fixed rate plus an inflation rate that adjusts every 6 months.
+I-Bond Rates provides current and historical interest rates for US Series I Savings Bonds. I-Bonds are inflation-protected savings bonds with a composite rate made up of a fixed rate plus an inflation rate that adjusts every 6 months. Looking up an issue period also returns what a bond bought then earns today, from its fixed rate and the inflation rate at its latest six-month reset.
 
 ## Installation
 
